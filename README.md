@@ -156,9 +156,9 @@ Cada gem y prompt sigue estos principios:
 
 ## 🔗 Conecta Conmigo
 
-📱 **LinkedIn**: [https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/]  
+📱 **LinkedIn**: [linkedin.com/in/cristian-gonzalez-diaz-azimut](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)  
 🐙 **GitHub**: [github.com/Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)  
-💼 **Portfolio**: [Tu portfolio aquí]
+💼 **Portfolio**: [github.com/Cris-Diaz-EP/high-fidelity-gems](https://github.com/Cris-Diaz-EP/high-fidelity-gems)
 
 ## 📝 Licencia
 
