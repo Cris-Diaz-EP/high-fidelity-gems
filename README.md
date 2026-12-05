@@ -180,6 +180,6 @@ Si tienes preguntas o sugerencias sobre los prompts, abre un issue o contacta di
 
 ---
 
-**Última actualización**: 2026-08-10  
-**Versión**: 1.0.0  
+**Última actualización**: 2026-12-04  
+**Versión**: 1.0.1  
 **Mantenedor**: [Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
