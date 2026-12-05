@@ -110,11 +110,11 @@ Diseñados para tareas que requieren múltiples pasos y procesamiento complejo:
 
 ## 🔑 Características Clave
 
-✅ **Alta Fidelidad**: Prompts tesados y optimizados  
+✅ **Alta Fidelidad**: Prompts testeados y optimizados  
 ✅ **Modular**: Fácil de adaptar y combinar  
 ✅ **Documentado**: Cada prompt incluye explicación detallada  
 ✅ **Escalable**: Diseñado para producción  
-✅ **Precisión**: Optimizado para resultados específicos  
+✅ **Precisión**: Optimizado para resultados específicos
 
 ## 📚 Documentación
 
