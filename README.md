@@ -4,7 +4,7 @@ Colección de **Gems y System Prompts de alta fidelidad** estructurados para **G
 
 ## 📖 Descripción
 
-Este repositorio contiene un conjunto de prompts altamente optimizados y sistemas de instrucciones (Gems) que maximizan la capacidad de procesamiento de **Google Gemini** para casos de uso empresariales, creativos y técnicos. Cada prompt está diseñado con principios de ingeniería de prompts de última generación.
+Este repositorio contiene un conjunto de prompts altamente optimizados y sistemas de instrucciones (Gems) que maximizan la capacidad de procesamiento de **Google Gemini** para casos de uso empresariales y creativos.
 
 ## 🎯 Propósito
 
@@ -17,81 +17,16 @@ Este repositorio contiene un conjunto de prompts altamente optimizados y sistema
 
 ```
 high-fidelity-gems/
+├── LICENSE
 ├── README.md
-├── ARCHITECTURE.md
-├── USAGE_GUIDE.md
-│
-├── 📂 system-prompts/
-│   ├── 🔹 technical/
-│   │   ├── code-reviewer.md
-│   │   ├── technical-writer.md
-│   │   └── architecture-advisor.md
-│   │
-│   ├── 🔹 creative/
-│   │   ├── content-creator.md
-│   │   ├── copywriter.md
-│   │   └── brand-strategist.md
-│   │
-│   ├── 🔹 business/
-│   │   ├── business-analyst.md
-│   │   ├── market-researcher.md
-│   │   └── strategy-consultant.md
-│   │
-│   └── 🔹 specialized/
-│       ├── data-analyst.md
-│       ├── project-manager.md
-│       └── research-assistant.md
-│
-├── 📂 workflow-gems/
-│   ├── 🔹 automation/
-│   │   ├── email-generator.md
-│   │   ├── documentation-builder.md
-│   │   └── report-creator.md
-│   │
-│   ├── 🔹 analysis/
-│   │   ├── sentiment-analyzer.md
-│   │   ├── data-summarizer.md
-│   │   └── trend-detector.md
-│   │
-│   └── 🔹 optimization/
-│       ├── content-optimizer.md
-│       ├── seo-specialist.md
-│       └── performance-enhancer.md
-│
-├── 📂 templates/
-│   ├── gem-template.md
-│   ├── prompt-template.md
-│   └── workflow-template.md
-│
-└── 📂 examples/
-    ├── 🎯 use-cases/
-    │   ├── case-study-1.md
-    │   ├── case-study-2.md
-    │   └── case-study-3.md
-    │
-    └── 🧪 test-prompts/
-        └── examples.md
+└── prompts/
+    └── technical/
+        └── modo-blindado.md
 ```
 
 ## 🚀 Cómo Utilizar
 
-### 1. **Exploración Inicial**
-- Revisa `ARCHITECTURE.md` para entender la estructura de los prompts.
-- Lee `USAGE_GUIDE.md` para instrucciones detalladas.
-
-### 2. **Seleccionar un Gem o Prompt**
-- Navega por las categorías (`system-prompts/`, `workflow-gems/`).
-- Elige el prompt que se ajuste a tu necesidad.
-
-### 3. **Implementación**
-- Copia el contenido del archivo `.md`
-- Úsalo directamente en **Google Gemini** o en tu aplicación integrada.
-- Personaliza según tus necesidades específicas.
-
-### 4. **Optimización**
-- Monitorea los resultados.
-- Ajusta los parámetros del prompt según sea necesario.
-- Documenta mejoras y comparte feedback.
+La librería está en fase inicial (`v1.0.1`) y actualmente incluye el primer módulo operativo: [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md).
 
 ## 📊 Categorías de Prompts
 
@@ -118,9 +53,7 @@ Diseñados para tareas que requieren múltiples pasos y procesamiento complejo:
 
 ## 📚 Documentación
 
-- **[ARCHITECTURE.md](./ARCHITECTURE.md)** - Explicación de la arquitectura y principios de diseño
-- **[USAGE_GUIDE.md](./USAGE_GUIDE.md)** - Guía paso a paso para usar los prompts
-- **[Templates](./templates/)** - Plantillas para crear nuevos prompts
+La librería está en fase inicial (`v1.0.1`) y actualmente incluye el primer módulo operativo: [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md).
 
 ## 🎓 Principios de Ingeniería de Prompts
 
