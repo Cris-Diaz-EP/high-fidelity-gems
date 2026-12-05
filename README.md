@@ -156,7 +156,7 @@ Cada gem y prompt sigue estos principios:
 
 ## 🔗 Conecta Conmigo
 
-📱 **LinkedIn**: [Tu LinkedIn aquí]  
+📱 **LinkedIn**: [https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/]  
 🐙 **GitHub**: [github.com/Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)  
 💼 **Portfolio**: [Tu portfolio aquí]
 
