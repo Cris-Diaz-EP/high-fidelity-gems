@@ -1,118 +1,54 @@
-# 💎 High-Fidelity Gems & System Prompts
+# High-Fidelity Gems & System Prompts
 
-Colección de **Gems y System Prompts de alta fidelidad** estructurados para **Google Gemini**, diseñados para flujos de trabajo complejos y tareas de precisión.
+![Estado: colección documental](https://img.shields.io/badge/estado-colecci%C3%B3n%20documental-4c566a)
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](./LICENSE)
+![Enfoque: AI Governance](https://img.shields.io/badge/enfoque-AI%20Governance-6a5acd)
 
-## 📖 Descripción
+Colección de Gems y *System Prompts* para Google Gemini, con instrucciones técnicas explícitas para procesar texto y código con límites definidos.  
+Incluye un ejemplo de prompt que pide basarse en el contexto proporcionado, señalar contradicciones y registrar validaciones.  
+Pensado para quienes diseñan, adaptan o evalúan asistentes y necesitan hacer más visible su comportamiento esperado.
 
-Este repositorio contiene un conjunto de prompts altamente optimizados y sistemas de instrucciones (Gems) que maximizan la capacidad de procesamiento de **Google Gemini** para casos de uso empresariales y creativos.
+> **Alcance:** este repositorio contiene plantillas e información de diseño; no es una gema de software instalable, una integración ejecutable ni una certificación de conformidad con ISO/IEC 42001, NIST AI RMF o el EU AI Act.
 
-## 🎯 Propósito
+## Contenido del repositorio
 
-- **Eficiencia**: Reduce el tiempo de iteración en la creación de prompts efectivos.
-- **Consistencia**: Garantiza resultados de alta calidad en múltiples ejecuciones.
-- **Escalabilidad**: Facilita la integración en flujos de trabajo automatizados.
-- **Precisión**: Optimizados para tareas que requieren exactitud y detalle.
+| Ruta | Contenido |
+|---|---|
+| [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md) | Plantilla de Gem técnica con rol, reglas de operación, formato de respuesta y sección de registro de validaciones. Recomienda Google Gemini / GitHub Copilot. |
+| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Principios de diseño declarados y estructura propuesta para un *System Prompt*: rol/objetivo, contexto/reglas, formato y ejemplos. |
+| [`USAGE_GUIDE.md`](./USAGE_GUIDE.md) | Instrucciones para copiar un prompt, sustituir variables entre corchetes y usarlo en un chat o en las instrucciones de una Gem de Gemini. |
+| [`LICENSE`](./LICENSE) | Texto de la licencia MIT. |
+| [`README.md`](./README.md) | Presentación, alcance y guía de uso del repositorio. |
 
-## 📁 Estructura del Repositorio
+## Guía rápida de uso (Quickstart)
 
-```
-high-fidelity-gems/
-├── LICENSE
-├── README.md
-└── prompts/
-    └── technical/
-        └── modo-blindado.md
-```
+No se requiere instalación: los recursos son archivos Markdown para leer y adaptar. Para probar la plantilla en menos de dos minutos:
 
-## 🚀 Cómo Utilizar
+1. Abre [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md) y copia el texto que aparece en su bloque **System Prompt (Instrucciones del Gem)**.
+2. Sustituye `[AQUÍ TU TEXTO / DATOS A PROCESAR]` por el texto o código que quieras analizar.
+3. Pega las instrucciones al inicio de una conversación con Gemini o configura el contenido como instrucciones de una Gem. La guía también recomienda Gemini y describe la opción de chat/Gem.
+4. Revisa la salida: el formato solicitado incluye estado de la fuente, resultado procesado y registro de validaciones.
 
-La librería está en fase inicial (`v1.0.1`) y actualmente incluye el primer módulo operativo: [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md).
+**Ejemplo concreto:** pega un fragmento de código en la variable de entrada y solicita su procesamiento. El prompt instruye al modelo a basarse únicamente en el contexto proporcionado, no asumir datos externos y señalar contradicciones; adapta el objetivo si necesitas otra transformación.
 
-## 📊 Categorías de Prompts
+## Gobernanza, límites y supervisión humana
 
-### 💼 System Prompts (Roles y Expertos)
-Definen el comportamiento y la especialización de Gemini para roles específicos:
-- **Technical**: Code reviewers, technical writers, architects
-- **Creative**: Content creators, copywriters, strategists
-- **Business**: Analysts, researchers, consultants
-- **Specialized**: Data analysts, project managers, research assistants
+La plantilla `modo-blindado.md` aporta controles declarativos para guiar el comportamiento del modelo:
 
-### 🔄 Workflow Gems (Flujos Complejos)
-Diseñados para tareas que requieren múltiples pasos y procesamiento complejo:
-- **Automation**: Generadores de contenido automático
-- **Analysis**: Análisis profundos de datos
-- **Optimization**: Mejora y optimización continua
+- **Límites de contexto:** indica que la respuesta debe basarse en el input o repositorio y que se explicite cuando falte información.
+- **Reducción de supuestos y alucinaciones:** pide no inventar intenciones ni datos externos, y señalar contradicciones antes de procesar.
+- **Formato previsible:** solicita estado de la fuente, nivel de confianza, resultado y validaciones aplicadas.
+- **Trazabilidad (Auditability):** incluye un registro textual de datos verificados y restricciones aplicadas.
+- **Supervisión humana (Human-in-the-Vision):** una persona debe revisar la salida y el registro antes de usar el resultado en decisiones o procesos relevantes. El repositorio no implementa revisión humana automática ni garantiza que el modelo siga las instrucciones.
 
-## 🔑 Características Clave
+Estos elementos son decisiones de diseño de prompts, no controles técnicos de ejecución. No hay en el repositorio pruebas, telemetría, mecanismos de enforcement, evaluación formal de riesgos ni mapeo documentado a requisitos de ISO/IEC 42001, NIST AI RMF o EU AI Act. Úsalos como punto de partida para análisis y adaptación; valida el comportamiento con casos representativos y aplica los procesos de gobernanza pertinentes a tu contexto.
 
-✅ **Alta Fidelidad**: Prompts testeados y optimizados  
-✅ **Modular**: Fácil de adaptar y combinar  
-✅ **Documentado**: Cada prompt incluye explicación detallada  
-✅ **Escalable**: Diseñado para producción  
-✅ **Precisión**: Optimizado para resultados específicos
+## Contribuciones, licencia y contacto
 
-## 📚 Documentación
+Las contribuciones pueden proponerse mediante un *fork* y un *Pull Request*. Para facilitar la revisión, explica el propósito, los cambios de comportamiento esperados, los límites del prompt y ejemplos de entrada/salida; evita incluir datos sensibles en ejemplos.
 
-La librería está en fase inicial (`v1.0.1`) y actualmente incluye el primer módulo operativo: [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md).
+El proyecto se distribuye bajo la [licencia MIT](./LICENSE). La licencia no supone garantía de resultados ni de cumplimiento normativo.
 
-## 🎓 Principios de Ingeniería de Prompts
-
-Cada gem y prompt sigue estos principios:
-
-1. **Claridad**: Instrucciones concisas y directas
-2. **Contexto**: Información suficiente para tomar decisiones informadas
-3. **Restricciones**: Límites claros sobre el alcance
-4. **Ejemplos**: Casos de uso y salida esperada
-5. **Iteración**: Diseñado para mejora continua
-
-## 💡 Casos de Uso
-
-### Para Desarrolladores
-- Automatizar revisión de código
-- Generar documentación técnica
-- Diseñar arquitecturas
-
-### Para Creadores de Contenido
-- Generar ideas y contenido
-- Optimizar para SEO
-- Crear estrategias de marca
-
-### Para Empresas
-- Análisis de mercado
-- Informes de negocios
-- Estrategia y planificación
-
-### Para Investigadores
-- Síntesis de datos
-- Detección de tendencias
-- Análisis profundo
-
-## 🔗 Conecta Conmigo
-
-📱 **LinkedIn**: [linkedin.com/in/cristian-gonzalez-diaz-azimut](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)  
-🐙 **GitHub**: [github.com/Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)  
-💼 **Portfolio**: [github.com/Cris-Diaz-EP/high-fidelity-gems](https://github.com/Cris-Diaz-EP/high-fidelity-gems)
-
-## 📝 Licencia
-
-Este proyecto está bajo licencia MIT. Siéntete libre de usar, modificar y distribuir estos prompts en tus proyectos.
-
-## 🤝 Contribuciones
-
-¿Tienes un prompt o gem que te gustaría compartir? Las contribuciones son bienvenidas:
-
-1. Fork el repositorio
-2. Crea una rama con tu feature
-3. Commit tus cambios
-4. Push a la rama
-5. Abre un Pull Request
-
-## 📞 Soporte
-
-Si tienes preguntas o sugerencias sobre los prompts, abre un issue o contacta directamente.
-
----
-
-**Última actualización**: 2026-12-04  
-**Versión**: 1.0.1  
-**Mantenedor**: [Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+- **Mantenedor:** [Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-felipe-gonz%C3%A1lez-d%C3%ADaz-396714338/)
+- **Consultoría / contacto:** [COMPLETAR]
