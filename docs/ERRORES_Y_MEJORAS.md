@@ -1,19 +1,19 @@
-﻿[<- Volver a la portada](../README.md) | [Anterior: Guia explicativa](./GUIA_EXPLICATIVA.md) | [Siguiente: Pruebas y mediciones ->](./PRUEBAS_Y_MEDICIONES.md)
+[<- Back to Home](../README.md) | [Previous: Explanatory Guide](./GUIA_EXPLICATIVA.md) | [Next: Tests and Measurements ->](./PRUEBAS_Y_MEDICIONES.md)
 
-# Errores y mejoras: `modo-blindado`
+# Issues and Improvements: `modo-blindado`
 
-Registro de incidencias detectadas, saneamiento y mejoras aplicadas en `modo-blindado`.
+Log of detected issues, sanitization, and improvements applied in `modo-blindado`.
 
-## 1. Incidencias y mejoras aplicadas
-| Area / Aspecto | Problema / Riesgo detectado | Mejora aplicada | Estado |
+## 1. Logged Issues and Fixes
+| Area | Detected Issue / Risk | Applied Fix | Status |
 | :--- | :--- | :--- | :--- |
-| Bloques de codigo en Markdown | Bloques text abiertos sin cierre en ARCHITECTURE.md y modo-blindado.md | Cierre explicito de bloques de codigo y saneamiento de formato Markdown | Resuelto |
-| Codificacion y ortografia | Caracteres mal codificados en UTF-8 y errata STRICTA en modo-blindado.md | Limpieza de codificacion de texto y correccion a ESTRICTA | Resuelto |
-| Terminologia y estandar HITL | Presencia de terminologia previa | Alineacion a supervision humana HITL y estructura documental en docs/ | Resuelto |
-| Propiedad intelectual e identidad | Licencia MIT previa y nombre anterior de repositorio (high-fidelity-gems) | Reserva exclusiva de derechos (Todos los derechos reservados) y estandarizacion a modo-blindado | Resuelto |
+| Markdown code blocks | Unclosed text fences in ARCHITECTURE.md and modo-blindado.md | Explicit closing fences and Markdown sanitization | Resolved |
+| Encoding & spelling | UTF-8 encoding artifacts and STRICTA typo | Clean UTF-8 text and corrected spelling | Resolved |
+| Terminology & HITL | Legacy terminology and outdated profile URL | Aligned to *Skills*, **HITL** oversight, and updated LinkedIn URL | Resolved |
+| IP & repository identity | Prior MIT license and legacy repository naming | Exclusive copyright reservation (**All rights reserved**) and `modo-blindado` standardization | Resolved |
 
-## 2. Control y supervision humana (HITL)
-- Las mejoras documentales y de formato fortalecen la claridad y trazabilidad, pero toda ejecucion real de prompts, edicion de archivos y publicacion en Git requiere validacion **HITL**.
+## 2. Human-in-the-Loop (HITL) Control
+- Documentation and formatting fixes improve clarity and traceability, but every prompt execution, file edit, and Git push requires **HITL** approval.
 
 ---
-[<- Volver a la portada](../README.md) | [Anterior: Guia explicativa](./GUIA_EXPLICATIVA.md) | [Siguiente: Pruebas y mediciones ->](./PRUEBAS_Y_MEDICIONES.md)
+[<- Back to Home](../README.md) | [Previous: Explanatory Guide](./GUIA_EXPLICATIVA.md) | [Next: Tests and Measurements ->](./PRUEBAS_Y_MEDICIONES.md)

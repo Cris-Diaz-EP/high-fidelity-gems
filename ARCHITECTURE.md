@@ -1,16 +1,17 @@
-# 🏛️ Arquitectura de Prompts de Alta Fidelidad
+# High-Fidelity Prompt Architecture
 
-Este documento define los principios de diseño y la estructura utilizada para construir System Prompts y Gems de alta precisión para **Google Gemini**.
+This document defines the design principles and structure used to build high-precision *System Prompts* and *Skills* for AI assistants.
 
-## 🎯 Principios de Diseño
-1. **Asignación de Rol Clara:** Definición explícita de la identidad y límites del modelo.
-2. **Contexto Estructurado:** Provisión de reglas de negocio y restricciones operativas.
-3. **Formato de Salida Estricto:** Control total sobre la estructura de respuesta (Markdown, JSON, etc.).
-4. **Manejo de Casos Borde:** Instrucciones claras sobre cómo reaccionar ante ambigüedades.
+## Design Principles
+1. **Clear Role Assignment:** Explicit definition of assistant identity, scope, and boundaries.
+2. **Structured Context:** Provision of business rules and operational constraints.
+3. **Strict Output Format:** Explicit control over response structure (Markdown, JSON, etc.).
+4. **Edge-Case Handling:** Clear instructions on how to handle ambiguities or missing context.
 
-## 📂 Estructura de un Prompt de Alta Fidelidad
+## Base Structure of a High-Fidelity Prompt
 ```text
-[ROL Y OBJETIVO]
-[CONTEXTO Y Reglas]
-[FORMATO DE SALIDA]
-[EJEMPLOS / FEW-SHOT]
+[ROLE AND OBJECTIVE]
+[CONTEXT AND RULES]
+[OUTPUT FORMAT]
+[EXAMPLES / FEW-SHOT]
+```

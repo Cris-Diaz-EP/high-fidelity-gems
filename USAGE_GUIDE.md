@@ -1,13 +1,13 @@
-# 📖 Guía de Uso
+# Usage Guide
 
-## 🚀 Cómo utilizar los Prompts y Gems
+## How to Use Prompts and Skills
 
-1. **Copiar el Prompt:** Elige la plantilla que necesites dentro de las carpetas de categorías.
-2. **Personalizar Variables:** Reemplaza los valores entre corchetes `[como este]` con la información específica de tu caso.
-3. **Usar en Google Gemini:**
-   * **En Chat:** Pega el texto directamente al inicio de la conversación.
-   * **En Gems de Gemini:** Configura el texto dentro de las "Instrucciones del Gem" para reutilizarlo cuando quieras.
+1. **Copy the Prompt:** Select the template you need under the repository directories.
+2. **Customize Placeholders:** Replace bracketed values (`[like this]`) with details specific to your case.
+3. **Use in Assistant Sessions or Skills:**
+   * **In Chat:** Paste the instructions at the start of the conversation.
+   * **In a Skill:** Configure the instructions inside your *Skill* definition for reusable execution.
 
-## 👤 Autor
+## Author
 - **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
-- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-felipe-gonz%C3%A1lez-d%C3%ADaz-396714338/)
+- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
