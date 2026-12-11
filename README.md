@@ -39,4 +39,8 @@ Portafolio tecnico y coleccion documental de diseno de *System Prompts* y *Skill
 
 Copyright (c) 2026 Cristian Felipe Gonzalez Diaz. **Todos los derechos reservados.**
 
-La autoria intelectual, el diseno y los textos de este repositorio pertenecen exclusivamente a Cristian Felipe Gonzalez Diaz. Este repositorio se publica unicamente con fines de demostracion tecnica y portafolio profesional; **no es software de codigo abierto** y queda prohibida su copia, plagio, atribucion de autoria ajena, modificacion, redistribucion o uso comercial sin autorizacion expresa y por escrito del autor. Consulta el archivo [`LICENSE`](LICENSE).
+La autoria intelectual, el diseno y los textos de este repositorio pertenecen exclusivamente a Cristian Felipe Gonzalez Diaz. Este repositorio se publica unicamente con fines de demostracion tecnica, evaluacion y portafolio profesional.
+
+**Se permite** su lectura, descarga (clonacion) y uso personal o de evaluacion interna sin fines de lucro, siempre que se conserve intacta la atribucion de autoria original y la integridad de sus reglas.
+
+**Queda prohibido** corromper o alterar su contenido para presentarlo como obra propia, el plagio, la atribucion de autoria ajena, su redistribucion publica o su uso comercial sin autorizacion expresa y por escrito del autor. Consulta el archivo [`LICENSE`](LICENSE).
