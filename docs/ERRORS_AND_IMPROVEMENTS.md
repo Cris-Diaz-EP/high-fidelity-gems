@@ -1,4 +1,4 @@
-[<- Back to Home](../README.md) | [Previous: Explanatory Guide](./GUIA_EXPLICATIVA.md) | [Next: Tests and Measurements ->](./PRUEBAS_Y_MEDICIONES.md)
+﻿[<- Back to Home](../README.md) | [Previous: Explanatory Guide](./EXPLANATORY_GUIDE.md) | [Next: Tests and Measurements ->](./TESTS_AND_MEASUREMENTS.md)
 
 # Issues and Improvements: `modo-blindado`
 
@@ -16,4 +16,5 @@ Log of detected issues, sanitization, and improvements applied in `modo-blindado
 - Documentation and formatting fixes improve clarity and traceability, but every prompt execution, file edit, and Git push requires **HITL** approval.
 
 ---
-[<- Back to Home](../README.md) | [Previous: Explanatory Guide](./GUIA_EXPLICATIVA.md) | [Next: Tests and Measurements ->](./PRUEBAS_Y_MEDICIONES.md)
+[<- Back to Home](../README.md) | [Previous: Explanatory Guide](./EXPLANATORY_GUIDE.md) | [Next: Tests and Measurements ->](./TESTS_AND_MEASUREMENTS.md)
+

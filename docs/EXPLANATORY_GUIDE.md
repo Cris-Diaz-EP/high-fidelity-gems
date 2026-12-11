@@ -1,4 +1,4 @@
-[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORES_Y_MEJORAS.md)
+﻿[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORS_AND_IMPROVEMENTS.md)
 
 # Explanatory Guide: `modo-blindado`
 
@@ -17,4 +17,5 @@ Practical guide to high-fidelity prompt architecture, using [`prompts/technical/
 4. Review the output, source status, and validation log under **HITL** supervision.
 
 ---
-[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORES_Y_MEJORAS.md)
+[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORS_AND_IMPROVEMENTS.md)
+

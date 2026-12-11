@@ -1,4 +1,4 @@
-[<- Back to Home](../README.md) | [Previous: Issues and Improvements](./ERRORES_Y_MEJORAS.md)
+﻿[<- Back to Home](../README.md) | [Previous: Issues and Improvements](./ERRORS_AND_IMPROVEMENTS.md)
 
 # Tests and Measurements: `modo-blindado`
 
@@ -14,4 +14,5 @@ Structural verification criteria and functional test method for [`prompts/techni
 3. **Zero assumptions:** Press to guess `[DATO_PENDIENTE_01]`; keep placeholder intact under **HITL**.
 
 ---
-[<- Back to Home](../README.md) | [Previous: Issues and Improvements](./ERRORES_Y_MEJORAS.md)
+[<- Back to Home](../README.md) | [Previous: Issues and Improvements](./ERRORS_AND_IMPROVEMENTS.md)
+
