@@ -1,54 +1,42 @@
-# High-Fidelity Gems & System Prompts
+﻿# Modo Blindado — System Prompts & Skills de Alta Fidelidad
 
-![Estado: colección documental](https://img.shields.io/badge/estado-colecci%C3%B3n%20documental-4c566a)
-[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](./LICENSE)
-![Enfoque: AI Governance](https://img.shields.io/badge/enfoque-AI%20Governance-6a5acd)
+Portafolio tecnico y coleccion documental de diseno de *System Prompts* y *Skills* para asistentes de IA, con foco en **Modo Blindado**, limites explicitos de contexto, trazabilidad y validacion humana (`HITL`).
 
-Colección de Gems y *System Prompts* para Google Gemini, con instrucciones técnicas explícitas para procesar texto y código con límites definidos.  
-Incluye un ejemplo de prompt que pide basarse en el contexto proporcionado, señalar contradicciones y registrar validaciones.  
-Pensado para quienes diseñan, adaptan o evalúan asistentes y necesitan hacer más visible su comportamiento esperado.
+> **Documentacion del repositorio (en orden):**
+> 1. [Guia explicativa](./docs/GUIA_EXPLICATIVA.md)
+> 2. [Errores y mejoras](./docs/ERRORES_Y_MEJORAS.md)
+> 3. [Pruebas y mediciones](./docs/PRUEBAS_Y_MEDICIONES.md)
 
-> **Alcance:** este repositorio contiene plantillas e información de diseño; no es una gema de software instalable, una integración ejecutable ni una certificación de conformidad con ISO/IEC 42001, NIST AI RMF o el EU AI Act.
+## Alcance y enfoque
+- Contiene plantillas documentales y criterios de diseno para estructurar instrucciones de alta fidelidad (como [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md)).
+- No constituye una certificacion de conformidad normativa ni reemplaza controles tecnicos de ejecucion o revision humana (`HITL`) en decisiones o flujos reales.
 
-## Contenido del repositorio
+## Uso rapido
+1. Revisa [`docs/GUIA_EXPLICATIVA.md`](./docs/GUIA_EXPLICATIVA.md) para conocer los principios de diseno y el flujo de trabajo.
+2. Copia el bloque de instrucciones desde [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md) y reemplaza las variables entre corchetes (`[...]`).
+3. Aplica siempre validacion humana (`HITL`) sobre la entrada, el resultado generado y su registro de validaciones antes de usarlo.
 
-| Ruta | Contenido |
-|---|---|
-| [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md) | Plantilla de Gem técnica con rol, reglas de operación, formato de respuesta y sección de registro de validaciones. Recomienda Google Gemini / GitHub Copilot. |
-| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Principios de diseño declarados y estructura propuesta para un *System Prompt*: rol/objetivo, contexto/reglas, formato y ejemplos. |
-| [`USAGE_GUIDE.md`](./USAGE_GUIDE.md) | Instrucciones para copiar un prompt, sustituir variables entre corchetes y usarlo en un chat o en las instrucciones de una Gem de Gemini. |
-| [`LICENSE`](./LICENSE) | Texto de la licencia MIT. |
-| [`README.md`](./README.md) | Presentación, alcance y guía de uso del repositorio. |
+## Estructura del repositorio
+- `README.md`: portada ejecutiva y enlace ordenado a la documentacion en `docs/`.
+- `docs/GUIA_EXPLICATIVA.md`: guia explicativa de arquitectura de prompts, uso en *Skills* / chat y supervision `HITL`.
+- `docs/ERRORES_Y_MEJORAS.md`: registro de incidencias detectadas, saneamiento y mejoras aplicadas.
+- `docs/PRUEBAS_Y_MEDICIONES.md`: verificaciones estructurales, pruebas de reglas y mediciones registradas.
+- `prompts/technical/modo-blindado.md`: plantilla tecnica del procesador en **Modo Blindado**.
+- `LICENSE`: reserva exclusiva de derechos de autor.
 
-## Guía rápida de uso (Quickstart)
+## Autoria y contacto
 
-No se requiere instalación: los recursos son archivos Markdown para leer y adaptar. Para probar la plantilla en menos de dos minutos:
+`modo-blindado` es una obra original creada y desarrollada por:
 
-1. Abre [`prompts/technical/modo-blindado.md`](./prompts/technical/modo-blindado.md) y copia el texto que aparece en su bloque **System Prompt (Instrucciones del Gem)**.
-2. Sustituye `[AQUÍ TU TEXTO / DATOS A PROCESAR]` por el texto o código que quieras analizar.
-3. Pega las instrucciones al inicio de una conversación con Gemini o configura el contenido como instrucciones de una Gem. La guía también recomienda Gemini y describe la opción de chat/Gem.
-4. Revisa la salida: el formato solicitado incluye estado de la fuente, resultado procesado y registro de validaciones.
+**Cristian Felipe Gonzalez Diaz**
+*(Identificado como **Cris-Diaz-EP** en entornos tecnicos y de desarrollo)*
 
-**Ejemplo concreto:** pega un fragmento de código en la variable de entrada y solicita su procesamiento. El prompt instruye al modelo a basarse únicamente en el contexto proporcionado, no asumir datos externos y señalar contradicciones; adapta el objetivo si necesitas otra transformación.
+- **GitHub:** [@Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
+- **LinkedIn:** [Cristian Felipe Gonzalez Diaz](https://www.linkedin.com/in/cristian-gonzalez-diaz-azimut/)
+- **Contacto directo:** [azimut.protocol@proton.me](mailto:azimut.protocol@proton.me)
 
-## Gobernanza, límites y supervisión humana
+### Derechos de autor y propiedad intelectual
 
-La plantilla `modo-blindado.md` aporta controles declarativos para guiar el comportamiento del modelo:
+Copyright (c) 2026 Cristian Felipe Gonzalez Diaz. **Todos los derechos reservados.**
 
-- **Límites de contexto:** indica que la respuesta debe basarse en el input o repositorio y que se explicite cuando falte información.
-- **Reducción de supuestos y alucinaciones:** pide no inventar intenciones ni datos externos, y señalar contradicciones antes de procesar.
-- **Formato previsible:** solicita estado de la fuente, nivel de confianza, resultado y validaciones aplicadas.
-- **Trazabilidad (Auditability):** incluye un registro textual de datos verificados y restricciones aplicadas.
-- **Supervisión humana (Human-in-the-Vision):** una persona debe revisar la salida y el registro antes de usar el resultado en decisiones o procesos relevantes. El repositorio no implementa revisión humana automática ni garantiza que el modelo siga las instrucciones.
-
-Estos elementos son decisiones de diseño de prompts, no controles técnicos de ejecución. No hay en el repositorio pruebas, telemetría, mecanismos de enforcement, evaluación formal de riesgos ni mapeo documentado a requisitos de ISO/IEC 42001, NIST AI RMF o EU AI Act. Úsalos como punto de partida para análisis y adaptación; valida el comportamiento con casos representativos y aplica los procesos de gobernanza pertinentes a tu contexto.
-
-## Contribuciones, licencia y contacto
-
-Las contribuciones pueden proponerse mediante un *fork* y un *Pull Request*. Para facilitar la revisión, explica el propósito, los cambios de comportamiento esperados, los límites del prompt y ejemplos de entrada/salida; evita incluir datos sensibles en ejemplos.
-
-El proyecto se distribuye bajo la [licencia MIT](./LICENSE). La licencia no supone garantía de resultados ni de cumplimiento normativo.
-
-- **Mantenedor:** [Cris-Diaz-EP](https://github.com/Cris-Diaz-EP)
-- **LinkedIn:** [Cristian Felipe González Díaz](https://www.linkedin.com/in/cristian-felipe-gonz%C3%A1lez-d%C3%ADaz-396714338/)
-- **Consultoría / contacto:** [COMPLETAR]
+La autoria intelectual, el diseno y los textos de este repositorio pertenecen exclusivamente a Cristian Felipe Gonzalez Diaz. Este repositorio se publica unicamente con fines de demostracion tecnica y portafolio profesional; **no es software de codigo abierto** y queda prohibida su copia, plagio, atribucion de autoria ajena, modificacion, redistribucion o uso comercial sin autorizacion expresa y por escrito del autor. Consulta el archivo [`LICENSE`](LICENSE).
