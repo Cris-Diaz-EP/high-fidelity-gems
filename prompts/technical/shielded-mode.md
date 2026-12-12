@@ -1,4 +1,4 @@
-# AI Processor — Modo Blindado
+# AI Processor — Shielded Mode
 
 > **Category:** Technical / Specialized
 > **Recommended Environment:** AI Assistant / Skill Workflow

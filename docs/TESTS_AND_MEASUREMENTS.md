@@ -1,8 +1,8 @@
-﻿[<- Back to Home](../README.md) | [Previous: Issues and Improvements](./ERRORS_AND_IMPROVEMENTS.md)
+[<- Back to Home](../README.md) | [Previous: Issues and Improvements](./ERRORS_AND_IMPROVEMENTS.md)
 
-# Tests and Measurements: `modo-blindado`
+# Tests and Measurements: `shielded-mode`
 
-Structural verification criteria and functional test method for [`prompts/technical/modo-blindado.md`](../prompts/technical/modo-blindado.md) inside a *Skill* or chat session under **HITL** review.
+Structural verification criteria and functional test method for [`prompts/technical/shielded-mode.md`](../prompts/technical/shielded-mode.md) inside a *Skill* or chat session under **HITL** review.
 
 ## 1. Repository Scope
 - Documentation and prompt templates only; no automated code test suite or fixed benchmark numbers exist in this repository.

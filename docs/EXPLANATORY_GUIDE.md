@@ -1,8 +1,8 @@
-﻿[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORS_AND_IMPROVEMENTS.md)
+[<- Back to Home](../README.md) | [Next: Issues and Improvements ->](./ERRORS_AND_IMPROVEMENTS.md)
 
-# Explanatory Guide: `modo-blindado`
+# Explanatory Guide: `shielded-mode`
 
-Practical guide to high-fidelity prompt architecture, using [`prompts/technical/modo-blindado.md`](../prompts/technical/modo-blindado.md), and Human-in-the-Loop (`HITL`).
+Practical guide to high-fidelity prompt architecture, using [`prompts/technical/shielded-mode.md`](../prompts/technical/shielded-mode.md), and Human-in-the-Loop (`HITL`).
 
 ## 1. High-Fidelity Design Principles
 - **Clear Role Assignment:** Explicit definition of assistant identity, scope, and limits.
@@ -11,7 +11,7 @@ Practical guide to high-fidelity prompt architecture, using [`prompts/technical/
 - **Edge-Case Handling:** Explicit refusal when context is missing or contradictory, without inventing data.
 
 ## 2. How to Use Locally
-1. Copy the **System Prompt** block from [`prompts/technical/modo-blindado.md`](../prompts/technical/modo-blindado.md).
+1. Copy the **System Prompt** block from [`prompts/technical/shielded-mode.md`](../prompts/technical/shielded-mode.md).
 2. Replace bracketed placeholders (`[...]`), including `[INSERT TEXT OR DATA HERE]`, with your real input.
 3. Paste at the start of a chat session or configure inside a *Skill* definition.
 4. Review the output, source status, and validation log under **HITL** supervision.
